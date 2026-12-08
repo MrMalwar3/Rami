@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#190024">
+
+    <title>Malek - OP Gorilla Tag Cheats</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #190024;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+        }
+
+        .banner {
+            background: #7200a8;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-size: 13px;
+            font-weight: bold;
+            border-bottom: 1px solid #000;
+            z-index: 2;
+        }
+
+        .main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        h1 {
+            color: white;
+            font-size: 64px;
+            margin: 0 0 20px;
+            text-align: center;
+            animation: floatLogo 4s ease-in-out infinite;
+        }
+
+        @keyframes floatLogo {
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-8px);
+            }
+        }
+
+        p {
+            color: white;
+            text-align: center;
+            font-size: 18px;
+            margin: 8px 0;
+        }
+
+        .thebest {
+            margin-bottom: 25px;
+            position: relative;
+            height: 28px;
+            width: 100%;
+            max-width: 500px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .thebest p {
+            position: absolute;
+            margin: 0;
+            opacity: 0;
+            animation: rotateText 15s infinite;
+        }
+
+        .thebest p:nth-child(1) {
+            animation-delay: 0s;
+        }
+
+        .thebest p:nth-child(2) {
+            animation-delay: 5s;
+        }
+
+        .thebest p:nth-child(3) {
+            animation-delay: 10s;
+        }
+
+        @keyframes rotateText {
+            0% {
+                opacity: 0;
+            }
+            4%, 29% {
+                opacity: 1;
+            }
+            33%, 100% {
+                opacity: 0;
+            }
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        button {
+            background: #7200a8;
+            border: 1px solid #000;
+            color: white;
+            padding: 14px 30px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 25px;
+            box-shadow: 0 4px 6px rgba(0,0,0,.2);
+            transition: .25s ease;
+        }
+
+            button:hover {
+                border-color: white;
+                transform: translateY(-3px);
+            }
+
+            button:focus-visible {
+                outline: 2px solid white;
+                outline-offset: 4px;
+            }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            width: 100%;
+            background: rgba(0,0,0,.25);
+            position: relative;
+            z-index: 1;
+        }
+
+            footer p {
+                font-size: 14px;
+                margin: 0;
+            }
+
+        .triangle-container {
+            position: fixed;
+            inset: 0;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .triangle {
+            position: absolute;
+            bottom: -100px;
+            width: 40px;
+            height: 40px;
+            background: magenta;
+            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+            animation: floatUp 12s infinite linear;
+            opacity: 0;
+        }
+
+            .triangle:nth-child(1) {
+                left: 10%;
+                width: 30px;
+                height: 30px;
+                animation-duration: 9s;
+            }
+
+            .triangle:nth-child(2) {
+                left: 25%;
+                width: 55px;
+                height: 55px;
+                animation-duration: 14s;
+                animation-delay: 2s;
+            }
+
+            .triangle:nth-child(3) {
+                left: 45%;
+                width: 25px;
+                height: 25px;
+                animation-duration: 10s;
+                animation-delay: 4s;
+            }
+
+            .triangle:nth-child(4) {
+                left: 65%;
+                width: 60px;
+                height: 60px;
+                animation-duration: 16s;
+                animation-delay: 1s;
+            }
+
+            .triangle:nth-child(5) {
+                left: 80%;
+                width: 35px;
+                height: 35px;
+                animation-duration: 11s;
+                animation-delay: 3s;
+            }
+
+            .triangle:nth-child(6) {
+                left: 90%;
+                width: 45px;
+                height: 45px;
+                animation-duration: 13s;
+                animation-delay: 5s;
+            }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0;
+            }
+
+            20%, 80% {
+                opacity: .8;
+            }
+
+            100% {
+                transform: translateY(-110vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 36px;
+            }
+
+            .buttons {
+                flex-direction: column;
+                width: 100%;
+                max-width: 260px;
+            }
+
+            button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!--   <div class="banner">
+           Christmas Sale | 25% Off!
+
+     </div>-->
+
+    <div class="triangle-container">
+        <div class="triangle"></div>
+        <div class="triangle"></div>
+        <div class="triangle"></div>
+        <div class="triangle"></div>
+        <div class="triangle"></div>
+        <div class="triangle"></div>
+    </div>
+
+    <main class="main">
+
+        <h1>Malek</h1>
+
+        <div class="thebest">
+            <p>Overpowered Gorilla Tag Crashers</p>
+            <p>30+ Overpowered Mods</p>
+            <p>Made For Cheaters</p>
+        </div>
+
+        <div class="buttons">
+            <button type="button" onclick="buyNow()">
+                Buy Now
+            </button>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>2026 Malek. All Rights Reserved</p>
+    </footer>
+
+    <script>
+        function buyNow() {
+            alert("Not Available Yet!");
+        }
+    </script>
+
+</body>
+</html>
